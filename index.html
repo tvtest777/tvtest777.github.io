@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Mein Twitch Stream – luniluni777</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0e0e10;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      margin: 20px 0;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    iframe {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    }
+    .chat {
+      max-width: 350px;
+    }
+    @media (min-width: 1200px) {
+      .container {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Willkommen im Stream von <span style="color:#9146FF;">luniluni777</span> 🎥</h1>
+
+  <div class="container">
+    <!-- Twitch Player -->
+    <iframe
+      src="https://player.twitch.tv/?channel=luniluni777&parent=tvtest777.github.io"
+      height="480"
+      width="854"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Twitch Chat -->
+    <iframe
+      frameborder="0"
+      scrolling="no"
+      id="chat_embed"
+      src="https://www.twitch.tv/embed/luniluni777/chat?parent=tvtest777.github.io"
+      height="480"
+      width="350"
+      class="chat">
+    </iframe>
+  </div>
+</body>
+</html>
+
